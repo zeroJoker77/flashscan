@@ -1,7 +1,7 @@
 ## flashscan
 
 A fast, lightweight, multithreaded TCP port scanner written in C, supporting both TCP Connect and raw-socket SYN scanning with basic service identification.
-
+> Originally built in 2018; rewritten in 2026 with multithreading and SYN scan support.
 ## Features
 
 - Concurrent TCP Connect scanning (POSIX threads)
